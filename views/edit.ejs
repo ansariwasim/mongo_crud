@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit</title>
+</head>
+<body>
+    <H1>Edit The Message</H1>
+    <p>This message send to from: <b> <%= allChat.from %></b> to <b> <%= allChat.to %></b></p>
+    <form method="post" action="/chats/<%= allChat.id %>?_method=PATCH">
+        <textarea name="msg" cols="20" rows="8"><%= allChat.msg %> </textarea>
+        <br> <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
